@@ -14,4 +14,4 @@ Site responsivo de cafeteria desenvolvido com HTML e CSS.
 - Animações com CSS
 
 ## Status
-🚧 Em desenvolvimento
+✅ Concluído
