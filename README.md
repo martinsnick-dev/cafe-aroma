@@ -11,7 +11,7 @@ Site responsivo de cafeteria desenvolvido com HTML e CSS.
 - Layout com Flexbox e Grid
 - Design Mobile First
 - Responsividade para celulares e desktops
-- Animações com CSS
+- Animações com CSS.
 
 ## Status
 ✅ Concluído
